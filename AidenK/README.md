@@ -226,6 +226,23 @@
 - 站点没有章节目录：书页是整本按字符分页的全本阅读，章节按「第 N 页」呈现，正文连续、广告与页选择器已剔除。
 - 列表页无封面，卡片为纯文字卡；详情页有封面的书才下发封面。
 
+## 香香腐宅小说（boylove.cc / fuloveboy6.com） · 1.0.0
+
+- 插件 id：`com.idj.boylove.novel`
+- 类型：`novel`（小说）
+- 文件：`boylove-novel-1.0.0.idjplugin`
+- 直链：https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/boylove-novel-1.0.0.idjplugin
+- 单插件订阅：https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/boylove-novel-subscription.json
+
+### 更新记录
+
+**1.0.0**
+- 新站点接入：香香腐宅小说频道，与漫画插件同一套 JSON 接口，只把「类型固定位」从 1 换成 2。
+- 8 个分组：全部小说 / 连载中 / 已完结 / 人气榜 / 耽美 / 甜文 / 娱乐圈 / 穿越快穿。
+- 搜索（`type=2`）、详情（作者 / 狀態 / 简介 / 封面）、目录（一次拉全并按 `sort` 排序）、整章正文直读。
+- 正文按 `<br>` 还原段落，剔除「下方广告 / 每月运营成本」行，单段超 2 万字按句号切。
+- 入口 `boylove.cc`，`fuloveboy6.com` 主域，`takufu.net` / `l04lov.com` 自动回退；四个入口已在真站跑通首页、8 个分组、搜索、两本书详情/目录/正文。
+
 ## 索引
 
 `index.json` 记录各插件当前版本与下载直链，可用于 App 内的版本比对。
