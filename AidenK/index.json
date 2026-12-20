@@ -85,6 +85,15 @@
       "file": "boylove-comic-1.0.4.idjplugin",
       "url": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/boylove-comic-1.0.4.idjplugin",
       "notes": "分类页精简为 4 个 chip：全部漫画（最近更新/人气）＋分类（连载中/已完结）；修掉 1.0.2 里 cate 固定写 1 导致「全部漫画」只出韩漫的问题；地区/类型/题材不铺 chip，站点排行榜页 404 不设榜单"
+    },
+    {
+      "id": "com.idj.getav",
+      "name": "GetAV",
+      "type": "video",
+      "version": "1.0.1",
+      "file": "getav-1.0.1.idjplugin",
+      "url": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/getav-1.0.1.idjplugin",
+      "notes": "分类按站点真实维度重铺，共 20 个 chip 且不显示分组标题：sortBy=updatedAt/releaseDate/rating、uc=true、/api/genres 的 10 个类型、year=2021~2026；20 个 chip 真站翻页全绿，详情 7 集 / 播放 HLS / 搜索均跑通"
     }
   ]
 }
