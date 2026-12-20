@@ -81,10 +81,10 @@
       "id": "com.idj.boylove",
       "name": "香香腐宅",
       "type": "comic",
-      "version": "1.0.3",
-      "file": "boylove-comic-1.0.3.idjplugin",
-      "url": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/boylove-comic-1.0.3.idjplugin",
-      "notes": "分类页按站点真实筛选重铺：全部漫画（最近更新/人气）、分类（连载中/已完结/韩漫/清水），并修掉 1.0.2 里 cate 固定写 1 导致「全部漫画」其实只出韩漫的问题；日/国/台与「有肉」服务端返回全站同一份列表，故不铺；站点排行榜页 404，不设榜单"
+      "version": "1.0.4",
+      "file": "boylove-comic-1.0.4.idjplugin",
+      "url": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/boylove-comic-1.0.4.idjplugin",
+      "notes": "分类页精简为 4 个 chip：全部漫画（最近更新/人气）＋分类（连载中/已完结）；修掉 1.0.2 里 cate 固定写 1 导致「全部漫画」只出韩漫的问题；地区/类型/题材不铺 chip，站点排行榜页 404 不设榜单"
     }
   ]
 }
