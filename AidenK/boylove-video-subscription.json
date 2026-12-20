@@ -1,0 +1,13 @@
+{
+  "name": "香香腐宅影片",
+  "plugins": [
+    {
+      "id": "com.idj.boylove.video",
+      "name": "香香腐宅影片",
+      "type": "video",
+      "version": "1.0.0",
+      "description": "香香腐宅 BoLove 影片频道：BL卡通 / BL欧美 / BL华人三档片单，标题搜索，点开直出 HLS 播放",
+      "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/boylove-video-1.0.0.idjplugin"
+    }
+  ]
+}
