@@ -1,0 +1,13 @@
+{
+  "name": "GetAV 订阅",
+  "plugins": [
+    {
+      "id": "com.idj.getav",
+      "name": "GetAV",
+      "type": "video",
+      "version": "1.0.1",
+      "description": "GetAV（getav.co）JAV 索引：分类按站点维度铺（最新更新 / 最近发行 / 高分 / 无码 / 10 个类型 / 2021-2026 年份），搜索、详情多线路与 HLS 直出。成人内容",
+      "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/getav-1.0.1.idjplugin"
+    }
+  ]
+}
