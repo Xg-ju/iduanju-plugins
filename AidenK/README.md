@@ -249,24 +249,6 @@
 - 正文按 `<br>` 还原段落，剔除「下方广告 / 每月运营成本」行，单段超 2 万字按句号切。
 - 入口 `boylove.cc`，`fuloveboy6.com` 主域，`takufu.net` / `l04lov.com` 自动回退；四个入口已在真站跑通首页、8 个分组、搜索、两本书详情/目录/正文。
 
-## 香香腐宅影片（boylove.cc / iqqbg.com） · 1.1.0
-
-- 插件 id：`com.idj.boylove.video`
-- 类型：`video`（影视/短片，成人内容 `adult: true`）
-- 文件：`boylove-video-1.1.0.idjplugin`
-- 直链：https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/boylove-video-1.1.0.idjplugin
-- 单插件订阅：https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/boylove-video-subscription.json
-
-### 更新记录
-
-**1.0.0**
-- 新站点接入：`boylove.cc/home/video/index.html` 的「影片」页。网页本身是空壳（只有 `#qcrecommend data-id="2"` 容器 + 加载图），真实片单由页面里的影片组件 `iqqbg.com/cn/recommend.php` 渲染，插件直接对接这个接口。
-- 三个频道：BL 卡通 / BL 欧美 / BL 华人，每页 48 条，`1 / N` 分页。
-- 搜索走同一接口的 `keyword`（服务端按标题过滤）；`s_tid` 标签筛选实测无效，未做标签分类。
-- 卡片：横版封面 + 标题 + 时长角标（`05:15`）+ 上传者副标题。
-- 影片条目没有独立详情页，播放信息编进条目 id；详情零请求，播放直接返回单条 HLS 流（带 `Referer: iqqbg.com`，有 `&e=` 过期参数时回填 `expiresAt`）。
-- 真站联调：首页 48 条、三分类、翻页、搜索、详情、前两条 m3u8 均 200 且 `#EXTM3U`、封面可取。
-
 ## 索引
 
 `index.json` 记录各插件当前版本与下载直链，可用于 App 内的版本比对。
