@@ -249,12 +249,12 @@
 - 正文按 `<br>` 还原段落，剔除「下方广告 / 每月运营成本」行，单段超 2 万字按句号切。
 - 入口 `boylove.cc`，`fuloveboy6.com` 主域，`takufu.net` / `l04lov.com` 自动回退；四个入口已在真站跑通首页、8 个分组、搜索、两本书详情/目录/正文。
 
-## 香香腐宅影片（boylove.cc / iqqbg.com） · 1.0.1
+## 香香腐宅影片（boylove.cc / iqqbg.com） · 1.1.0
 
 - 插件 id：`com.idj.boylove.video`
 - 类型：`video`（影视/短片，成人内容 `adult: true`）
-- 文件：`boylove-video-1.0.1.idjplugin`
-- 直链：https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/boylove-video-1.0.1.idjplugin
+- 文件：`boylove-video-1.1.0.idjplugin`
+- 直链：https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/boylove-video-1.1.0.idjplugin
 - 单插件订阅：https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/boylove-video-subscription.json
 
 ### 更新记录
