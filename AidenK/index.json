@@ -81,10 +81,10 @@
     {
       "id": "com.idj.tibiu",
       "name": "TIBIU漫画在线",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "file": "tibiu.idjplugin",
       "url": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/tibiu.idjplugin",
-      "notes": "分类按站点真实栏目重铺：全部漫画（最近更新/热门）、类型（条漫/绘本/故事漫画/单幅）、地区（日本/韩国/内地/台湾/欧美）、受众（BL/BG/R15）、来源（8 个源站）、排行榜（7 榜）；筛选面板补齐受众/来源/品质"
+      "notes": "分类只保留「类型」（4 项）与「排行榜」（7 榜）两组，其余筛选项留在筛选面板"
     }
   ]
 }
