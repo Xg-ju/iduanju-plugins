@@ -37,10 +37,10 @@
   {
    "id": "com.idj.tibiu",
    "name": "TIBIU漫画在线",
-   "version": "1.1.0",
+   "version": "1.1.1",
    "file": "tibiu.idjplugin",
    "url": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/tibiu.idjplugin",
-   "notes": "在 1.0.1 基础上只改分组：推荐（今日精选/最近更新/飙升榜）+ 榜单（人气/月票/收藏/今日/本周/本月/上升）；卡片字段保持 1.0.1 原样"
+   "notes": "更新地址（update.url）改到新仓库 iduanju-plugins/AidenK"
   },
   {
    "id": "com.idj.tibiu.novel",

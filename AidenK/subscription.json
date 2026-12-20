@@ -37,7 +37,7 @@
    "id": "com.idj.tibiu",
    "name": "TIBIU漫画在线",
    "type": "comic",
-   "version": "1.1.0",
+   "version": "1.1.1",
    "description": "TIBIU漫画在线（comic.tibiu.net）：推荐（今日精选/最近更新/飙升榜）与榜单（人气/月票/收藏/今日/本周/本月/上升），搜索、章节与原图阅读",
    "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/tibiu.idjplugin"
   },
