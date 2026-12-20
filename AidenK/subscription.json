@@ -2,22 +2,6 @@
   "name": "2004 插件源",
   "plugins": [
     {
-      "id": "com.idj.gangjuwang",
-      "name": "港剧网",
-      "type": "video",
-      "version": "1.0.2",
-      "description": "港剧网（gangjuwang.tv）：港剧/电影/电视剧/综艺/动漫，分类按站点导航，多线路 m3u8 直连",
-      "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/gangjuwang-1.0.2.idjplugin"
-    },
-    {
-      "id": "com.idj.tjtv",
-      "name": "泰剧TV",
-      "type": "video",
-      "version": "3.2.3",
-      "description": "泰剧TV：卡片封面行只有剧集才写 remarks（更新至N集/全N集），电影与单集不显示",
-      "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/taijutv-3.2.3.idjplugin"
-    },
-    {
       "id": "com.dongpian.video",
       "name": "懂片帝",
       "type": "video",
@@ -26,19 +10,51 @@
       "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/dongpiandi-1.6.0.idjplugin"
     },
     {
-      "id": "com.kanju2.video",
-      "name": "看剧AI",
-      "type": "video",
+      "id": "com.idj.boylove",
+      "name": "香香腐宅",
+      "type": "comic",
+      "version": "1.0.2",
+      "description": "香香腐宅 BoyLove（boylove.cc / fuloveboy6.com）：耽美 BL 条漫，精选/连载中/已完结/全部漫画 4 个分组，搜索、话目录与整话图片直读",
+      "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/boylove-comic-1.0.2.idjplugin"
+    },
+    {
+      "id": "com.idj.boylove.novel",
+      "name": "香香腐宅小说",
+      "type": "novel",
       "version": "1.0.0",
-      "description": "看剧AI（kanju2.ai）：推荐片单 + 本周追剧 + 7 个频道共 60 个分类，收藏与进度双向同步",
-      "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/kanju2-1.0.0.idjplugin"
+      "description": "香香腐宅 BoyLove 小说频道：全部/连载/完结/人气榜与耽美·甜文·娱乐圈题材分组，搜索、全量目录与整章正文直读",
+      "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/boylove-novel-1.0.0.idjplugin"
+    },
+    {
+      "id": "com.idj.fumanhua",
+      "name": "腐漫画",
+      "type": "comic",
+      "version": "1.0.2",
+      "description": "腐漫画（fumanhua.net）：耽美 BL 条漫站，今日更新/今日热门/近期更新/阅读排行 4 个分组，搜索、话目录与整话下拉读图",
+      "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/fumanhua-comic-1.0.2.idjplugin"
+    },
+    {
+      "id": "com.idj.fushuw",
+      "name": "福书网",
+      "type": "novel",
+      "version": "1.0.0",
+      "description": "福书网（m.fushuw.org）：耽美/BL 完本文库，9 个频道 + 本站推荐/最新更新/热门周月榜/年度榜，支持搜索；书页是整本按字符分页的全本阅读，章节按「页」呈现",
+      "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/fushuw-novel-1.0.0.idjplugin"
+    },
+    {
+      "id": "com.idj.gangjuwang",
+      "name": "港剧网",
+      "type": "video",
+      "version": "1.0.2",
+      "description": "港剧网（gangjuwang.tv）：港剧/电影/电视剧/综艺/动漫，分类按站点导航，多线路 m3u8 直连",
+      "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/gangjuwang-1.0.2.idjplugin"
     },
     {
       "id": "com.idj.tibiu",
       "name": "TIBIU漫画在线",
       "type": "comic",
-      "version": "1.1.1",
-      "description": "TIBIU漫画在线（comic.tibiu.net）：推荐（今日精选/最近更新/飙升榜）与榜单（人气/月票/收藏/今日/本周/本月/上升），搜索、章节与原图阅读",
+      "version": "1.2.0",
+      "description": "TIBIU漫画在线（comic.tibiu.net）：分类照站点栏目铺（全部漫画/类型/地区/受众/来源/排行榜），筛选面板含排序/状态/类型/地区/受众/来源/品质，搜索、章节与原图阅读",
       "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/tibiu.idjplugin"
     },
     {
@@ -50,36 +66,20 @@
       "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/tibiu-novel-1.0.0.idjplugin"
     },
     {
-      "id": "com.idj.fushuw",
-      "name": "福书网",
-      "type": "novel",
+      "id": "com.idj.tjtv",
+      "name": "泰剧TV",
+      "type": "video",
+      "version": "3.2.3",
+      "description": "泰剧TV：卡片封面行只有剧集才写 remarks（更新至N集/全N集），电影与单集不显示",
+      "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/taijutv-3.2.3.idjplugin"
+    },
+    {
+      "id": "com.kanju2.video",
+      "name": "看剧AI",
+      "type": "video",
       "version": "1.0.0",
-      "description": "福书网（m.fushuw.org）：耽美/BL 完本文库，9 个频道 + 本站推荐/最新更新/热门周月榜/年度榜，支持搜索；书页是整本按字符分页的全本阅读，章节按「页」呈现",
-      "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/fushuw-novel-1.0.0.idjplugin"
-    },
-    {
-      "id": "com.idj.boylove",
-      "name": "香香腐宅",
-      "type": "comic",
-      "version": "1.0.2",
-      "description": "香香腐宅 BoyLove（boylove.cc / fuloveboy6.com）：耽美 BL 条漫，精选/连载中/已完结/全部漫画 4 个分组，搜索、话目录与整话图片直读",
-      "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/boylove-comic-1.0.2.idjplugin"
-    },
-    {
-      "id": "com.idj.fumanhua",
-      "name": "腐漫画",
-      "type": "comic",
-      "version": "1.0.2",
-      "description": "腐漫画（fumanhua.net）：耽美 BL 条漫站，今日更新/今日热门/近期更新/阅读排行 4 个分组，搜索、话目录与整话下拉读图",
-      "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/fumanhua-comic-1.0.2.idjplugin"
-    },
-    {
-      "id": "com.idj.boylove.novel",
-      "name": "香香腐宅小说",
-      "type": "novel",
-      "version": "1.0.0",
-      "description": "香香腐宅 BoyLove 小说频道：全部/连载/完结/人气榜与耽美·甜文·娱乐圈题材分组，搜索、全量目录与整章正文直读",
-      "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/boylove-novel-1.0.0.idjplugin"
+      "description": "看剧AI（kanju2.ai）：推荐片单 + 本周追剧 + 7 个频道共 60 个分类，收藏与进度双向同步",
+      "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/kanju2-1.0.0.idjplugin"
     }
   ]
 }
