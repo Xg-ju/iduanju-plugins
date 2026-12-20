@@ -5,9 +5,9 @@
       "id": "com.idj.boylove",
       "name": "香香腐宅",
       "type": "comic",
-      "version": "1.0.1",
-      "description": "香香腐宅 BoyLove（boylove.cc / fuloveboy6.com）：耽美 BL 条漫，推荐/连载中/已完结/全部漫画 4 个分组，搜索、话目录与整话图片直读",
-      "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/boylove-comic-1.0.1.idjplugin"
+      "version": "1.0.3",
+      "description": "香香腐宅 BoyLove（boylove.cc / fuloveboy6.com）：耽美 BL 条漫，分类页「全部漫画」（最近更新/人气）＋「分类」（连载中/已完结/韩漫/清水），搜索、话目录与整话图片直读",
+      "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/boylove-comic-1.0.3.idjplugin"
     }
   ]
 }
