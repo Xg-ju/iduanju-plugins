@@ -35,14 +35,6 @@
       "notes": "新站点 kanju2.ai：9 组 60 分类（推荐/本周追剧/7 频道），支持筛选、搜索、多线路播放、弹幕与账号同步"
     },
     {
-      "id": "com.idj.tibiu",
-      "name": "TIBIU漫画在线",
-      "version": "1.1.1",
-      "file": "tibiu.idjplugin",
-      "url": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/tibiu.idjplugin",
-      "notes": "更新地址（update.url）改到新仓库 iduanju-plugins/AidenK"
-    },
-    {
       "id": "com.idj.tibiu.novel",
       "name": "TIBIU小说在线",
       "type": "novel",
@@ -85,6 +77,14 @@
       "file": "boylove-novel-1.0.0.idjplugin",
       "url": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/boylove-novel-1.0.0.idjplugin",
       "notes": "新站点接入：小说频道（同站漫画接口，类型固定位=2）；8 个分组、搜索、全量目录、整章正文；四域名自动回退，已在真站跑通全部入口"
+    },
+    {
+      "id": "com.idj.tibiu",
+      "name": "TIBIU漫画在线",
+      "version": "1.2.0",
+      "file": "tibiu.idjplugin",
+      "url": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/tibiu.idjplugin",
+      "notes": "分类按站点真实栏目重铺：全部漫画（最近更新/热门）、类型（条漫/绘本/故事漫画/单幅）、地区（日本/韩国/内地/台湾/欧美）、受众（BL/BG/R15）、来源（8 个源站）、排行榜（7 榜）；筛选面板补齐受众/来源/品质"
     }
   ]
 }
