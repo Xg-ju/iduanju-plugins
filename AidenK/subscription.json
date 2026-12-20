@@ -69,9 +69,9 @@
    "id": "com.idj.fumanhua",
    "name": "腐漫画",
    "type": "comic",
-   "version": "1.0.1",
-   "description": "腐漫画（fumanhua.net）：耽美 BL 条漫站，推荐/今日更新/今日热门/近期更新 4 个分组，搜索、话目录与整话下拉读图",
-   "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/fumanhua-comic-1.0.1.idjplugin"
+   "version": "1.0.2",
+   "description": "腐漫画（fumanhua.net）：耽美 BL 条漫站，今日更新/今日热门/近期更新/阅读排行 4 个分组，搜索、话目录与整话下拉读图",
+   "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/fumanhua-comic-1.0.2.idjplugin"
   }
  ]
 }

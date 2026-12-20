@@ -73,10 +73,10 @@
    "id": "com.idj.fumanhua",
    "name": "腐漫画",
    "type": "comic",
-   "version": "1.0.1",
-   "file": "fumanhua-comic-1.0.1.idjplugin",
-   "url": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/fumanhua-comic-1.0.1.idjplugin",
-   "notes": "分组改为 推荐/今日更新/今日热门/近期更新（推荐=站长推荐、今日热门=首页热门、今日/近期=最新更新页）；切分组加 HTML 与卡片缓存、空闲预热"
+   "version": "1.0.2",
+   "file": "fumanhua-comic-1.0.2.idjplugin",
+   "url": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/fumanhua-comic-1.0.2.idjplugin",
+   "notes": "分组去掉与 App 首页重复的「推荐」，改为 今日更新/今日热门/近期更新/阅读排行；切分组缓存与空闲预热"
   }
  ]
 }
