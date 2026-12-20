@@ -4,11 +4,10 @@
     {
       "id": "com.idj.tibiu",
       "name": "TIBIU漫画在线",
-      "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/tibiu.idjplugin",
       "type": "comic",
-      "adult": true,
-      "version": "1.1.0",
-      "description": "TIBIU漫画在线（comic.tibiu.net）：推荐（今日精选/最近更新/飙升榜）与榜单（人气/月票/收藏/今日/本周/本月/上升），搜索、章节与原图阅读"
+      "version": "1.2.0",
+      "description": "TIBIU漫画在线（comic.tibiu.net）：分类照站点栏目铺（全部漫画/类型/地区/受众/来源/排行榜），筛选面板含排序/状态/类型/地区/受众/来源/品质，搜索、章节与原图阅读",
+      "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/tibiu.idjplugin"
     }
   ],
   "cms": []
