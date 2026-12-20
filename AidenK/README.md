@@ -19,6 +19,12 @@
 - 「分组」按需求收敛为 4 个：**推荐 / 连载中 / 已完结 / 全部漫画**（推荐=站点人气排序）。
 - 没有最新话标题的条目兜底显示「连载中」，卡片不再出现空白的第二行。
 
+**1.0.1**
+- 分类改成三组 tab：**BL 卡通 / BL 欧美 / BL 华人**，组内按站点自己的标签铺子分类。
+- 站点标签参数是 `s_type=tag&s_tid={tagid}`（只传 `s_tid` 服务端会忽略），并且每个频道各有一套标签，所以子分类按频道分别取。
+- 子分类只保留真有内容、且确实能筛出差异的：BL卡通 → 成人动画 / 成人卡通 / 720p；BL欧美 → 成人动画 / 成人卡通 / 中文字幕；BL华人 → 韩国 / 日本 / 720p。
+- 12 个分类全部真站跑通（BL卡通 227 部、BL欧美 433 部、BL华人 1591 部，子分类 10~1591 部不等）。
+
 **1.0.0**
 - 新站点接入：耽美 BL 条漫站，入口 `boylove.cc`，`fuloveboy6.com` 为主域，`takufu.net` / `l04lov.com` 做自动回退（入口域名在部分网络被污染）。
 - 4 个分组：推荐 / 连载中 / 已完结 / 全部漫画（站点「地区」筛选参数自身失效，未纳入）。
@@ -243,12 +249,12 @@
 - 正文按 `<br>` 还原段落，剔除「下方广告 / 每月运营成本」行，单段超 2 万字按句号切。
 - 入口 `boylove.cc`，`fuloveboy6.com` 主域，`takufu.net` / `l04lov.com` 自动回退；四个入口已在真站跑通首页、8 个分组、搜索、两本书详情/目录/正文。
 
-## 香香腐宅影片（boylove.cc / iqqbg.com） · 1.0.0
+## 香香腐宅影片（boylove.cc / iqqbg.com） · 1.0.1
 
 - 插件 id：`com.idj.boylove.video`
 - 类型：`video`（影视/短片，成人内容 `adult: true`）
-- 文件：`boylove-video-1.0.0.idjplugin`
-- 直链：https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/boylove-video-1.0.0.idjplugin
+- 文件：`boylove-video-1.0.1.idjplugin`
+- 直链：https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/boylove-video-1.0.1.idjplugin
 - 单插件订阅：https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/boylove-video-subscription.json
 
 ### 更新记录
