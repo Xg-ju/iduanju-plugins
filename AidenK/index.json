@@ -64,10 +64,10 @@
    "id": "com.idj.boylove",
    "name": "香香腐宅",
    "type": "comic",
-   "version": "1.0.1",
-   "file": "boylove-comic-1.0.1.idjplugin",
-   "url": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/boylove-comic-1.0.1.idjplugin",
-   "notes": "分组按用户要求收敛为 4 个：推荐/连载中/已完结/全部漫画；无最新话的条目兜底显示「连载中」"
+   "version": "1.0.2",
+   "file": "boylove-comic-1.0.2.idjplugin",
+   "url": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/boylove-comic-1.0.2.idjplugin",
+   "notes": "分组「推荐」改名「精选」；切换分组加接口缓存（2min）与同请求合并，空闲时逐个预热分组，切回已看分组 0ms"
   },
   {
    "id": "com.idj.fumanhua",

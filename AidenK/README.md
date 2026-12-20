@@ -1,14 +1,19 @@
 # i短剧（idj）插件仓库
 
-## 香香腐宅（boylove.cc / fuloveboy6.com） · 1.0.1
+## 香香腐宅（boylove.cc / fuloveboy6.com） · 1.0.2
 
 - 插件 id：`com.idj.boylove`
 - 类型：`comic`（漫画）
-- 文件：`boylove-comic-1.0.1.idjplugin`
-- 直链：https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/boylove-comic-1.0.1.idjplugin
+- 文件：`boylove-comic-1.0.2.idjplugin`
+- 直链：https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/boylove-comic-1.0.2.idjplugin
 - 单插件订阅：https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/boylove-comic-subscription.json
 
 ### 更新记录
+
+**1.0.2**
+- 分组「推荐」改名「**精选**」（仍是站点人气排序），其余分组不变。
+- 切换分组提速：接口结果按 URL 缓存 2 分钟、同一请求并发合并；首页/分组加载后空闲 1.2s 起逐个预热其余分组。
+  - 实测（本地直连站点）：切回看过的分组 400ms → 0ms；空闲几秒后所有分组都是 0ms；首次切换仍约 360ms（站点单次接口耗时，无法再压）。
 
 **1.0.1**
 - 「分组」按需求收敛为 4 个：**推荐 / 连载中 / 已完结 / 全部漫画**（推荐=站点人气排序）。
