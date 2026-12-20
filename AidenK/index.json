@@ -89,10 +89,10 @@
     {
       "id": "com.idj.boylove.video",
       "name": "香香腐宅影片",
-      "version": "1.0.1",
-      "file": "boylove-video-1.0.1.idjplugin",
-      "url": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/boylove-video-1.0.1.idjplugin",
-      "notes": "分组改为 BL卡通 / BL欧美 / BL华人 三个 tab，组内子分类按站点标签铺（BL卡通：成人动画·成人卡通·720p；BL欧美：成人动画·成人卡通·中文字幕；BL华人：韩国·日本·720p），标签参数 s_type=tag&s_tid 已实测生效"
+      "version": "1.1.0",
+      "file": "boylove-video-1.1.0.idjplugin",
+      "url": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/boylove-video-1.1.0.idjplugin",
+      "notes": "修复详情页「信息已失效」：id 从长载荷改为 q3.{频道}.{页}.{uuid} 短 id，detail/play 按 id 回站点把这一条捞回来；12 个分类、搜索条目、冷启动按 id 找回全部真站验通"
     }
   ]
 }
