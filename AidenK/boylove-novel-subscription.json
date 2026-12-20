@@ -1,0 +1,13 @@
+{
+  "name": "香香腐宅小说",
+  "plugins": [
+    {
+      "id": "com.idj.boylove.novel",
+      "name": "香香腐宅小说",
+      "type": "novel",
+      "version": "1.0.0",
+      "description": "香香腐宅 BoyLove 小说频道：全部/连载/完结/人气榜与耽美·甜文·娱乐圈题材分组，搜索、全量目录与整章正文直读",
+      "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/boylove-novel-1.0.0.idjplugin"
+    }
+  ]
+}
