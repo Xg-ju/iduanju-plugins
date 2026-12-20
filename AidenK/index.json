@@ -73,10 +73,10 @@
    "id": "com.idj.fumanhua",
    "name": "腐漫画",
    "type": "comic",
-   "version": "1.0.0",
-   "file": "fumanhua-comic-1.0.0.idjplugin",
-   "url": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/fumanhua-comic-1.0.0.idjplugin",
-   "notes": "新站点 fumanhua.net：4 分组（推荐/连载中/已完结/全部漫画）+ 搜索 + 详情 + 整话读图全通；https 在部分网络被边缘 503，插件自动回退 http"
+   "version": "1.0.1",
+   "file": "fumanhua-comic-1.0.1.idjplugin",
+   "url": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/fumanhua-comic-1.0.1.idjplugin",
+   "notes": "分组改为 推荐/今日更新/今日热门/近期更新（推荐=站长推荐、今日热门=首页热门、今日/近期=最新更新页）；切分组加 HTML 与卡片缓存、空闲预热"
   }
  ]
 }
