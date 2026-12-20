@@ -53,15 +53,6 @@
       "notes": "新站点 m.fushuw.org：9 频道 + 推荐/最新/周月榜/年度榜共 17 分类；搜索、详情、正文全通；书页无章节目录，按「页」呈现"
     },
     {
-      "id": "com.idj.boylove",
-      "name": "香香腐宅",
-      "type": "comic",
-      "version": "1.0.2",
-      "file": "boylove-comic-1.0.2.idjplugin",
-      "url": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/boylove-comic-1.0.2.idjplugin",
-      "notes": "分组「推荐」改名「精选」；切换分组加接口缓存（2min）与同请求合并，空闲时逐个预热分组，切回已看分组 0ms"
-    },
-    {
       "id": "com.idj.fumanhua",
       "name": "腐漫画",
       "type": "comic",
@@ -85,6 +76,15 @@
       "file": "tibiu.idjplugin",
       "url": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/tibiu.idjplugin",
       "notes": "分类只保留「类型」（4 项）与「排行榜」（7 榜）两组，其余筛选项留在筛选面板"
+    },
+    {
+      "id": "com.idj.boylove",
+      "name": "香香腐宅",
+      "type": "comic",
+      "version": "1.0.3",
+      "file": "boylove-comic-1.0.3.idjplugin",
+      "url": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/boylove-comic-1.0.3.idjplugin",
+      "notes": "分类页按站点真实筛选重铺：全部漫画（最近更新/人气）、分类（连载中/已完结/韩漫/清水），并修掉 1.0.2 里 cate 固定写 1 导致「全部漫画」其实只出韩漫的问题；日/国/台与「有肉」服务端返回全站同一份列表，故不铺；站点排行榜页 404，不设榜单"
     }
   ]
 }
