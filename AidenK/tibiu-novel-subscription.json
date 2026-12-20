@@ -1,0 +1,15 @@
+{
+  "name": "TIBIU小说在线",
+  "plugins": [
+    {
+      "id": "com.idj.tibiu.novel",
+      "name": "TIBIU小说在线",
+      "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/tibiu-novel-1.0.0.idjplugin",
+      "type": "novel",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "TIBIU小说在线（comic.tibiu.net/book）：推荐（最近更新/完结精选）与榜单（人气/收藏/月票/打赏）、BL/BG/GL/GG/福书分类，搜索、目录与正文阅读"
+    }
+  ],
+  "cms": []
+}

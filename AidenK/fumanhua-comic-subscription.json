@@ -1,0 +1,13 @@
+{
+  "name": "腐漫画",
+  "plugins": [
+    {
+      "id": "com.idj.fumanhua",
+      "name": "腐漫画",
+      "type": "comic",
+      "version": "1.0.0",
+      "description": "腐漫画（fumanhua.net）：耽美 BL 条漫站，推荐/连载中/已完结/全部漫画 4 个分组，搜索、话目录与整话下拉读图",
+      "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/fumanhua-comic-1.0.0.idjplugin"
+    }
+  ]
+}

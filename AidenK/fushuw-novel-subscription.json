@@ -1,0 +1,15 @@
+{
+  "name": "福书网",
+  "plugins": [
+    {
+      "id": "com.idj.fushuw",
+      "name": "福书网",
+      "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/fushuw-novel-1.0.0.idjplugin",
+      "type": "novel",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "福书网（m.fushuw.org）：耽美/BL 完本文库，9 个频道 + 本站推荐/最新更新/热门周月榜/年度榜，支持搜索；书页是整本按字符分页的全本阅读，章节按「页」呈现"
+    }
+  ],
+  "cms": []
+}

@@ -1,0 +1,174 @@
+# i短剧（idj）插件仓库
+
+## 香香腐宅（boylove.cc / fuloveboy6.com） · 1.0.1
+
+- 插件 id：`com.idj.boylove`
+- 类型：`comic`（漫画）
+- 文件：`boylove-comic-1.0.1.idjplugin`
+- 直链：https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/boylove-comic-1.0.1.idjplugin
+- 单插件订阅：https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/boylove-comic-subscription.json
+
+### 更新记录
+
+**1.0.1**
+- 「分组」按需求收敛为 4 个：**推荐 / 连载中 / 已完结 / 全部漫画**（推荐=站点人气排序）。
+- 没有最新话标题的条目兜底显示「连载中」，卡片不再出现空白的第二行。
+
+**1.0.0**
+- 新站点接入：耽美 BL 条漫站，入口 `boylove.cc`，`fuloveboy6.com` 为主域，`takufu.net` / `l04lov.com` 做自动回退（入口域名在部分网络被污染）。
+- 4 个分组：推荐 / 连载中 / 已完结 / 全部漫画（站点「地区」筛选参数自身失效，未纳入）。
+- 搜索、详情（作者/简介/题材标签/完整话目录）、整话读图全通；VIP 锁章给明确提示而不是空图。
+- 卡片竖版海报，文案「更新至第 N 话」/「完结」。
+
+## 腐漫画（fumanhua.net） · 1.0.0
+
+- 插件 id：`com.idj.fumanhua`
+- 类型：`comic`（漫画）
+- 文件：`fumanhua-comic-1.0.0.idjplugin`
+- 直链：https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/fumanhua-comic-1.0.0.idjplugin
+- 单插件订阅：https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/fumanhua-comic-subscription.json
+- 站点：https://www.fumanhua.net/list/danmei/
+
+### 更新记录
+
+**1.0.0**
+- 新站点接入：耽美 BL 条漫，服务端渲染站，无 App 接口，全部按 HTML 解析。
+- 4 个分组：推荐（最新更新，100 部）/ 连载中 / 已完结 / 全部漫画（各 60 部一页）。
+- 搜索、详情（作者/类别/状态/完整话目录）、整话下拉读图全通；话目录已从站点的倒序改成 第01话 → 最新。
+- 站点 https 在部分网络会被 volcengine 边缘返回 503（http 正常），插件自动在 https / http 之间回退并记住能通的一套。
+- 站点对不存在页面返回 200 + 一张 87 部的大杂烩页，插件按标题识别并当作不存在。
+
+## 港剧网 · 1.0.2
+
+- 插件 id：`com.idj.gangjuwang`
+- 文件：`gangjuwang-1.0.2.idjplugin`
+- 直链：https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/gangjuwang-1.0.2.idjplugin
+- 站点：https://www.gangjuwang.tv
+
+### 更新记录
+
+**1.0.2**
+- 修复搜索：站点搜索页字段位是「关键词 + 13 个短横线」，前面不带 `-`；1.0.1 多写了一个前导短横线，站点返回 200 但结果区为空，等于搜不到东西。
+- 翻页同步修正为 `/search/{关键词}----------{页码}---.html`。
+
+**1.0.1**
+- 修复部分作品封面空白：豆瓣代理图按图床给 Referer，封面兜底取 `data-original`。
+
+**1.0.0**
+- 首个版本：首页、分类（39 项）、搜索、详情、多线路播放、筛选面板。
+
+
+## 泰剧TV · 3.2.3
+
+- 插件 id：`com.idj.tjtv`
+- 文件：`taijutv-3.2.3.idjplugin`
+- 直链：https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/taijutv-3.2.3.idjplugin
+- 卡片口径：封面下一行只有剧集写 `remarks`（更新至N集 / 全N集），电影与单集整行留空，不发 tags、不给 episodeCount
+- 3.2.3 只做加载提速，卡片与字段口径同 3.2.2：
+  - 列表补集数的详情请求并发 3 → 12，整盘预算 5s → 1.5s（慢站点不再拖整页）
+  - 页面内存缓存：首页/列表 60s、详情页 3min，同 URL 并发请求合并
+  - 集数缓存整盘只读一次、补完写回一次（原来每条都全量重写）
+  - 播放页 m3u8 清单缓存 5min；实测首页 2.2s→1.6s、频道/筛选/搜索 1.3s→0.5s、列表点详情 ≈0.01s
+
+## TIBIU漫画在线（comic.tibiu.net） · 1.1.0
+
+- 插件 id：`com.idj.tibiu`
+- 类型：`comic`（漫画）
+- 文件：`tibiu.idjplugin`
+- 直链：https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/tibiu.idjplugin
+- 单插件订阅：https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/tibiu-subscription.json
+- 状态：从 1.0.1 重新开始，**1.1.0 只改分组**：推荐（今日精选 / 最近更新 / 飙升榜）+ 榜单（人气 / 月票 / 收藏 / 今日 / 本周 / 本月 / 上升），其余逻辑（详情、搜索、读图、筛选面板）与 1.0.1 一致。
+
+## 看剧AI（kanju2.ai） · 1.0.0
+
+- 插件 id：`com.kanju2.video`
+- 文件：`kanju2-1.0.0.idjplugin`
+- 直链：https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/kanju2-1.0.0.idjplugin
+- 站点：https://www.kanju2.ai
+
+### 更新记录
+
+**1.0.0**
+- 新站点接入：站点 SPA 的 `/v1` 签名接口（HMAC 头）全部打通。
+- 9 组 60 分类：推荐 12 片单、本周追剧 4 类、7 个频道细分。
+- 卡片走竖版海报 + 一行更新状态；登录后收藏/历史双向同步。
+
+## 懂片帝 · 1.6.0
+
+- 插件 id：`com.dongpian.video`
+- 文件：`dongpiandi-1.6.0.idjplugin`
+- 直链：https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/dongpiandi-1.6.0.idjplugin
+- 站点：https://dongpian15.com
+
+### 更新记录
+
+**1.6.0**
+- 新增「推荐」分组：热门影片、大家都在看、国产新剧、韩剧在追、日剧上新、美剧续看、高分电影、电影热播、院线热映、即将上映、冷门好片、动画连载。
+- 电视剧加「古装剧」「悬疑剧」，电影加「动画电影」「剧情片」，纪录片精简为国产/英国。
+- 分类总数 60（宿主上限），实测每个分类都有数据且能翻页。
+
+**1.5.0**
+- 收藏与观看进度改成双向同步：登录后站点收藏/历史自动拉进 App；App 里点收藏、看剧进度会写回站点（/v1/users/me/library/sync 操作队列）。
+- 详情页会把卡片信息（标题/封面/类型/地区/年份）缓存到本地存储，回写时不必再拉一次详情。
+
+**1.4.0**
+- 卡片呈现对齐「泰剧TV 3.2.2」：竖版海报卡，标题下只留一行更新状态。
+- 文案规则：连载「更新至N集」、完结「全N集」、综艺「第N期」；电影等无集数条目整行留空。
+- 不再拼年份/地区进副标题，不再下发 tags / subtitle / episodeCount；分组、筛选、搜索、播放与 1.3.0 一致。
+
+**1.3.0**
+- 列表卡片改横版 16:9 大卡（Netflix 式观感），每行两列、卡片更宽。
+- 封面优先取站点横版剧照（1280×720 / 1920×1080），无横图的条目退回竖版海报居中裁切。
+- 分组、筛选、搜索、详情、播放逻辑与 1.2.0 完全一致。
+
+**1.2.0**
+- 分组调整为：本周追剧、电视剧、电影、短剧、动漫、综艺、纪录片、体育；筛选面板保持上一版不变。
+- 「本周追剧」四个子类：电视剧、电影、动漫、综艺，按站点最新更新排序，可翻页。
+- 其余分组保留题材/地区细分，合计 49 个子分类，全部实测有数据。
+
+**1.1.0**
+- 「推荐」分组拆成 12 个片单：热门影片、大家都在看、韩剧在追、日剧上新、美剧续看、国产新剧、高分电影、电影热播、院线热映、即将上映、冷门好片、动画连载；每个片单都接站点 `browse` 参数，可继续翻页（每页 20 条）。
+- 其他分组补细分：电视剧（国产/韩/日/美/港/台/泰/英）、电影（动作/喜剧/爱情/科幻/悬疑/犯罪/恐怖/战争）、短剧（逆袭/重生/战神/甜宠/古装/都市/穿越）、动漫（日漫/国漫/欧美/热血/恋爱）、综艺（真人秀/选秀/脱口秀/竞技/情感）、纪录片（国产/英国/美国）、体育（足球/篮球）。
+- 分类总数 57（宿主上限 60），全部子类实测均能出 20 条并支持下一页。
+
+**1.0.0**
+- 首个版本：推荐流、频道分类、六行筛选、搜索与联想词、详情（长剧自动补页）、多线路播放（4K/官方票据/直连 m3u8 排序）、弹幕。
+- 登录：`loginUrl` 网页登录 + 粘贴 Cookie 两条路；登录后读取云端观看历史与收藏，匿名会话不覆盖账号。
+- 接口走站点 `x-ai-movie-*` HMAC 签名，密钥取自当前前端 bundle。
+
+## TIBIU小说在线（comic.tibiu.net/book） · 1.0.0
+
+- 插件 id：`com.idj.tibiu.novel`
+- 类型：`novel`（小说）
+- 文件：`tibiu-novel-1.0.0.idjplugin`
+- 直链：https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/tibiu-novel-1.0.0.idjplugin
+- 单插件订阅：https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/tibiu-novel-subscription.json
+- 站点：https://comic.tibiu.net/book（TIBIU 的小说分区，与「TIBIU漫画在线」同站不同区）
+
+### 更新记录
+
+**1.0.0**
+- 首个版本：推荐（最近更新 / 完结精选）、榜单（人气 / 收藏 / 月票 / 打赏）、分类（BL / BG / GL / GG / 福书），共 11 个分类。
+- 搜索、详情（含全量目录）、正文阅读全部走站点 `index.php/api/book/*` JSON 接口。
+- 筛选面板：排序（最新 / 热门 / 收藏 / 评分）、进度、分类；站点的题材/字数/资费筛选接口不支持，未做。
+
+## 福书网（m.fushuw.org） · 1.0.0
+
+- 插件 id：`com.idj.fushuw`
+- 类型：`novel`（小说）
+- 文件：`fushuw-novel-1.0.0.idjplugin`
+- 直链：https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/fushuw-novel-1.0.0.idjplugin
+- 单插件订阅：https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/fushuw-novel-subscription.json
+- 站点：https://m.fushuw.org（福书网手机版，桌面同源 https://www.fushuw.org，封面图在这个域）
+
+### 更新记录
+
+**1.0.0**
+- 新站点接入：耽美/BL 完本文库，9 个频道（现代都市/古代架空/穿越重生/玄幻灵异/推理悬疑/网游竞技/BL同人/GL百合/无CP向）+ 精选（本站推荐/最新更新）+ 排行（总/周/月）+ 年度（2023/2024/2025），共 17 个分类。
+- 搜索走站点 EmpireCMS 表单（只能 POST，302 带 searchid），结果 10 条/页、可翻页。
+- 站点没有章节目录：书页是整本按字符分页的全本阅读，章节按「第 N 页」呈现，正文连续、广告与页选择器已剔除。
+- 列表页无封面，卡片为纯文字卡；详情页有封面的书才下发封面。
+
+## 索引
+
+`index.json` 记录各插件当前版本与下载直链，可用于 App 内的版本比对。
