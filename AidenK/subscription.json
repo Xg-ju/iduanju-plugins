@@ -5,9 +5,9 @@
       "id": "com.iduanju.anich",
       "name": "AniCh",
       "type": "video",
-      "version": "0.1.0",
-      "description": "AniCh（ani.emmmm.eu.org）番剧源：先在插件设置里填 AniCh 账号与密码，登录后取最新/索引/搜索、详情分集、多线路播放与弹幕",
-      "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/anich-video-0.1.0.idjplugin"
+      "version": "0.1.1",
+      "description": "AniCh 番剧源（镜像+主站双线路自动回退）：最新/索引/分类、详情分集、多线路播放与弹幕；播放与搜索需要 AniCh 账号，在插件设置里填账号密码即可自动登录",
+      "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/anich-video-0.1.1.idjplugin"
     },
     {
       "id": "com.dongpian.video",
