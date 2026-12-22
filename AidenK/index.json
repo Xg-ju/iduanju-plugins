@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "plugins": [
     {
       "id": "com.iduanju.anich",
@@ -50,6 +50,14 @@
       "file": "tibiu-novel-1.0.0.idjplugin",
       "url": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/tibiu-novel-1.0.0.idjplugin",
       "notes": "站点 comic.tibiu.net/book 小说分区：推荐 2 + 榜单 4 + 分类 5，共 11 个分类；搜索/详情/目录/正文全通"
+    },
+    {
+      "id": "com.idj.blxsw",
+      "name": "耽美小说网",
+      "version": "1.0.0",
+      "file": "blxsw-novel-1.0.0.idjplugin",
+      "url": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/blxsw-novel-1.0.0.idjplugin",
+      "notes": "新站点接入：m.blxsw.cc 耽美/BL 完本文库，9 频道 + 3 个榜单/推荐列表，搜索走 EmpireCMS 表单（POST + searchid 翻页）；正文按字符分页，章节=页"
     },
     {
       "id": "com.idj.fushuw",

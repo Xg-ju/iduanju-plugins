@@ -1,0 +1,15 @@
+{
+  "name": "耽美小说网",
+  "plugins": [
+    {
+      "id": "com.idj.blxsw",
+      "name": "耽美小说网",
+      "type": "novel",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "耽美小说网（m.blxsw.cc）：BL/GL 耽美完本文库，9 个频道 + 本站推荐/最新更新/热门·周·月排行，支持搜索；书页是整本按字符分页的全本阅读，章节按「页」呈现，页内「第 N 章」小标题分段",
+      "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/blxsw-novel-1.0.0.idjplugin"
+    }
+  ],
+  "cms": []
+}

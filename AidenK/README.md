@@ -1,5 +1,24 @@
 # i短剧（idj）插件仓库
 
+## 耽美小说网（m.blxsw.cc） · 1.0.0
+
+- 插件 id：`com.idj.blxsw`
+- 类型：`novel`（小说）
+- 文件：`blxsw-novel-1.0.0.idjplugin`
+- 直链：https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/blxsw-novel-1.0.0.idjplugin
+- 单插件订阅：https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/blxsw-novel-subscription.json
+
+### 更新记录
+
+**1.0.0**
+- 新站点接入：`m.blxsw.cc` 耽美小说网，BL/GL 完本文库（EmpireCMS 模板，与福书网同构）。
+- 分类分两组：**频道**（现代都市 / 古代架空 / 穿越重生 / 玄幻灵异 / 推理悬疑 / 网游竞技 / BL同人 / GL百合 / 无CP向）＋ **精选·排行**（本站推荐 / 最新更新 / 热门总榜 / 周排行 / 月排行）。
+- 搜索走站点 `POST /e/search/index.php`，拿 `searchid` 后按 `result/index.php?page=N` 翻页；实测「快穿」1536 条、77 页。
+- 书页是「整本按字符分页」的全本阅读：第一页同时是详情页和正文开头，第 N 页 = `/{频道}/{id}_(N-1).html`，每页约 8.7 千字，页内用「第 N 章」小标题分段，所以章节模型 = 页（第 N 页），正文标题带上该页里的章号。
+- 详情解析作者 / 状态（完结·连载）/ 更新时间 / 简介（自动切掉「总书评数…文章积分」和正文），标签补频道名 + 状态 + 「内容标签」。
+- 站点没有封面图，卡片走宿主默认占位；无登录、无 Cloudflare。
+- 本地实测：首页 36 条、频道首页 30 条 / 共 125 页（BL同人 3721 本）、搜索两页各 20 条、详情 272 页、正文第 1 / 3 页均取到段落。
+
 ## 香香腐宅（boylove.cc / fuloveboy6.com） · 1.0.2
 
 - 插件 id：`com.idj.boylove`
