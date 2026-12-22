@@ -4,10 +4,10 @@
     {
       "id": "com.iduanju.anich",
       "name": "AniCh",
-      "version": "0.1.0",
-      "file": "anich-video-0.1.0.idjplugin",
-      "url": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/anich-video-0.1.0.idjplugin",
-      "notes": "首个版本：protobuf 登录拿 token（_ 请求头）、最新/索引/搜索、详情分集、多线路播放、弹幕"
+      "version": "0.1.1",
+      "file": "anich-video-0.1.1.idjplugin",
+      "url": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/anich-video-0.1.1.idjplugin",
+      "notes": "修复主站 Cloudflare 403：改用官方 UA 并把镜像 anich.sends.eu.org 设为默认线路，两条线路自动回退；分页按站点 50 条；播放/弹幕要登录后才有令牌"
     },
     {
       "id": "com.idj.gangjuwang",
