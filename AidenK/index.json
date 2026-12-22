@@ -4,10 +4,10 @@
     {
       "id": "com.iduanju.anich",
       "name": "AniCh",
-      "version": "0.1.1",
-      "file": "anich-video-0.1.1.idjplugin",
-      "url": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/anich-video-0.1.1.idjplugin",
-      "notes": "修复主站 Cloudflare 403：改用官方 UA 并把镜像 anich.sends.eu.org 设为默认线路，两条线路自动回退；分页按站点 50 条；播放/弹幕要登录后才有令牌"
+      "version": "0.1.2",
+      "file": "anich-video-0.1.2.idjplugin",
+      "url": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/anich-video-0.1.2.idjplugin",
+      "notes": "账号字段声明 group=account，宿主直接把它渲染到「账号与云同步」区并支持账号密码登录；补 accountProfile/accountLogout"
     },
     {
       "id": "com.idj.gangjuwang",
