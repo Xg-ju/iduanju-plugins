@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "plugins": [
     {
       "id": "com.iduanju.anich",
@@ -119,6 +119,15 @@
       "file": "haitang30-novel-1.0.1.idjplugin",
       "url": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/haitang30-novel-1.0.1.idjplugin",
       "notes": "修复真机乱码：站点 Content-Type 无 charset，宿主按 UTF-8 解 GBK 正文；改 base64 取原始字节后插件内 GBK 解码"
+    },
+    {
+      "id": "com.sosadfun.novel",
+      "name": "废文网",
+      "type": "novel",
+      "version": "1.0.0",
+      "file": "sosadfun-novel-1.0.0.idjplugin",
+      "url": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/sosadfun-novel-1.0.0.idjplugin",
+      "notes": "新站点接入：废文网多镜像自动切换（废文.com/.net/.link/www/sosad.fun），插件内 WebView 登录，频道/搜索/详情目录/正文；待真机验证"
     }
   ]
 }

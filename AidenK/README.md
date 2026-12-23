@@ -1,5 +1,20 @@
 # i短剧（idj）插件仓库
 
+## 废文网（废文.com / SosadFun） · 1.0.0
+
+- 插件 id：`com.sosadfun.novel`
+- 类型：novel（成人内容，`adult: true`）
+- 文件：`sosadfun-novel-1.0.0.idjplugin`
+- 直链：https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/sosadfun-novel-1.0.0.idjplugin
+- 单插件订阅：https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/sosadfun-novel-subscription.json
+
+### 更新记录
+
+- 1.0.0 新站点接入：废文网 SosadFun，主域名废文.com，备用废文.net/.link、www 版与 sosad.fun 自动切换并记住可用域名。
+- 频道分类（首页动态发现）+ 搜索 + 作品详情/章节目录 + 正文；搜索与书库需注册账号，插件内 WebView 登录（`loginUrl`），Cookie 由宿主持久化。
+- 未登录可逛公开频道与公开章节；未登录搜索会提示登录。
+- 离线校验与冒烟通过，待真机验证（登录态、搜索结果、受限章节）。
+
 ## 海棠文学（haitang30.com） · 1.0.1
 
 - 插件 id：`com.haitang30.novel`

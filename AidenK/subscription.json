@@ -112,6 +112,15 @@
       "version": "1.0.1",
       "description": "海棠文学（haitang30.com）：成人小说源，11 个分类 + 最近更新/最新入库/点击·推荐总榜/完本等 10 个排行榜，搜索走 GBK 编码，全量章节目录与正文段落直读。成人内容",
       "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/haitang30-novel-1.0.1.idjplugin"
+    },
+    {
+      "id": "com.sosadfun.novel",
+      "name": "废文网",
+      "type": "novel",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "废文网 SosadFun（废文.com/.net/.link 多镜像自动切换）：原创/同人频道、搜索、详情目录与正文；搜索与书库需在插件内登录废文账号。成人内容",
+      "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/sosadfun-novel-1.0.0.idjplugin"
     }
   ]
 }

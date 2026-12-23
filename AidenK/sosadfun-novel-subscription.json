@@ -1,0 +1,15 @@
+{
+  "name": "废文网",
+  "plugins": [
+    {
+      "id": "com.sosadfun.novel",
+      "name": "废文网",
+      "type": "novel",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "废文网 SosadFun（废文.com/.net/.link 多镜像自动切换）：原创/同人频道、搜索、详情目录与正文；搜索与书库需在插件内登录废文账号。成人内容",
+      "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/sosadfun-novel-1.0.0.idjplugin"
+    }
+  ],
+  "cms": []
+}
