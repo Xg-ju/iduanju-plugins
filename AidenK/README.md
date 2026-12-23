@@ -1,20 +1,21 @@
 # i短剧（idj）插件仓库
 
-## 海棠文学（haitang30.com） · 1.0.0
+## 海棠文学（haitang30.com） · 1.0.1
 
 - 插件 id：`com.haitang30.novel`
 - 类型：novel（成人内容，`adult: true`）
-- 文件：`haitang30-novel-1.0.0.idjplugin`
-- 直链：https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/haitang30-novel-1.0.0.idjplugin
+- 文件：`haitang30-novel-1.0.1.idjplugin`
+- 直链：https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/haitang30-novel-1.0.1.idjplugin
 - 单插件订阅：https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/haitang30-novel-subscription.json
 
 ### 更新记录
 
+- 1.0.1 修复真机乱码：站点 HTTP `Content-Type` 不带 charset（页面 meta 才是 `charset=gbk`），宿主只按响应头猜编码、把 GBK 正文按 UTF-8 解码。改为 `responseType: base64` 取原始字节，插件内用 GBK 表反查解码（含符号/假名等 430 个表外字）；真实页面（分类/搜索/详情/目录/正文）离线回放零乱码。
 - 1.0.0 新站点接入：海棠文学成人小说源，11 个分类（精品文学/都市言情/穿越/女生频道等）+ 10 个排行榜（最近更新/最新入库/点击·推荐总榜/完本等），均可翻页。
 - 搜索实测必须 GBK 编码（UTF-8 关键词返回 0 条），插件内置 Unicode→GBK 编码表。
 - 详情与全部章节目录同页解析（旧→新，避开顶部「最新章节」倒序重复）；正文段落化并过滤导航文字；封面按 `img.haitang30.com/image/{id/1000}/{id}/{id}s.jpg` 拼图。
 - 章节页标题带 `(1/2)`，实测 `_2.html` 与 `page=2` 均无第二页，正文按页面实际内容返回。
-- 离线冒烟（首页/分类/排行榜/搜索/详情/目录/正文）与宿主体检通过，真机待验。
+- 离线冒烟（首页/分类/排行榜/搜索/详情/目录/正文）与宿主体检通过；1.0.0 真机发现乱码，1.0.1 已修，待真机复验。
 
 ## 耽美小说网（m.blxsw.cc） · 1.0.0
 

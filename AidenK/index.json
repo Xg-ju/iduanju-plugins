@@ -115,10 +115,10 @@
       "id": "com.haitang30.novel",
       "name": "海棠文学",
       "type": "novel",
-      "version": "1.0.0",
-      "file": "haitang30-novel-1.0.0.idjplugin",
-      "url": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/haitang30-novel-1.0.0.idjplugin",
-      "notes": "新站点接入：haitang30.com 海棠文学成人小说源，11 分类 + 10 排行榜，搜索 GBK 编码（内置编码表），详情/全量目录/正文段落直读；离线冒烟与宿主体检通过，真机待验"
+      "version": "1.0.1",
+      "file": "haitang30-novel-1.0.1.idjplugin",
+      "url": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/haitang30-novel-1.0.1.idjplugin",
+      "notes": "修复真机乱码：站点 Content-Type 无 charset，宿主按 UTF-8 解 GBK 正文；改 base64 取原始字节后插件内 GBK 解码"
     }
   ]
 }
