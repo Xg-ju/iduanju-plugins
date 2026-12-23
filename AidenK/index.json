@@ -110,6 +110,15 @@
       "file": "getav-1.0.1.idjplugin",
       "url": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/getav-1.0.1.idjplugin",
       "notes": "分类按站点真实维度重铺，共 20 个 chip 且不显示分组标题：sortBy=updatedAt/releaseDate/rating、uc=true、/api/genres 的 10 个类型、year=2021~2026；20 个 chip 真站翻页全绿，详情 7 集 / 播放 HLS / 搜索均跑通"
+    },
+    {
+      "id": "com.haitang30.novel",
+      "name": "海棠文学",
+      "type": "novel",
+      "version": "1.0.0",
+      "file": "haitang30-novel-1.0.0.idjplugin",
+      "url": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/haitang30-novel-1.0.0.idjplugin",
+      "notes": "新站点接入：haitang30.com 海棠文学成人小说源，11 分类 + 10 排行榜，搜索 GBK 编码（内置编码表），详情/全量目录/正文段落直读；离线冒烟与宿主体检通过，真机待验"
     }
   ]
 }

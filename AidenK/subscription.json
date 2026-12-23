@@ -104,6 +104,14 @@
       "version": "1.0.0",
       "description": "看剧AI（kanju2.ai）：推荐片单 + 本周追剧 + 7 个频道共 60 个分类，收藏与进度双向同步",
       "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/kanju2-1.0.0.idjplugin"
+    },
+    {
+      "id": "com.haitang30.novel",
+      "name": "海棠文学",
+      "type": "novel",
+      "version": "1.0.0",
+      "description": "海棠文学（haitang30.com）：成人小说源，11 个分类 + 最近更新/最新入库/点击·推荐总榜/完本等 10 个排行榜，搜索走 GBK 编码，全量章节目录与正文段落直读。成人内容",
+      "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/haitang30-novel-1.0.0.idjplugin"
     }
   ]
 }
