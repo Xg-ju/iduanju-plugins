@@ -128,6 +128,15 @@
       "file": "sosadfun-novel-1.0.0.idjplugin",
       "url": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/sosadfun-novel-1.0.0.idjplugin",
       "notes": "新站点接入：废文网多镜像自动切换（废文.com/.net/.link/www/sosad.fun），插件内 WebView 登录，频道/搜索/详情目录/正文；待真机验证"
+    },
+    {
+      "id": "com.thisav.video",
+      "name": "ThisAV",
+      "type": "video",
+      "version": "1.0.0",
+      "file": "thisav-video-1.0.0.idjplugin",
+      "url": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/thisav-video-1.0.0.idjplugin",
+      "notes": "新站点接入：ThisAV/MissAV 系镜像，dm 前缀归一化，最近更新/新作上市/无码+番号搜索+HLS 多路提取；待真机验证播放源"
     }
   ]
 }

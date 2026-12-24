@@ -1,0 +1,15 @@
+{
+  "name": "ThisAV",
+  "plugins": [
+    {
+      "id": "com.thisav.video",
+      "name": "ThisAV",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "ThisAV（thisav33.net，MissAV 系镜像）：最近更新/新作上市/无码影片，番号搜索，详情与 HLS 播放；dm 前缀自动归一化，无需登录。成人内容",
+      "manifest": "https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/thisav-video-1.0.0.idjplugin"
+    }
+  ],
+  "cms": []
+}

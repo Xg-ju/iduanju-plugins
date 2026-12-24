@@ -1,5 +1,20 @@
 # i短剧（idj）插件仓库
 
+## ThisAV（thisav33.net） · 1.0.0
+
+- 插件 id：`com.thisav.video`
+- 类型：video（成人内容，`adult: true`）
+- 文件：`thisav-video-1.0.0.idjplugin`
+- 直链：https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/thisav-video-1.0.0.idjplugin
+- 单插件订阅：https://raw.githubusercontent.com/Xg-ju/iduanju-plugins/main/AidenK/thisav-video-subscription.json
+
+### 更新记录
+
+- 1.0.0 新站点接入：ThisAV（MissAV/nJAV 镜像系），`/dm{数字}` 前缀自动剥离归一化，id 用番号。
+- 分类：最近更新（首页）/新作上市/无码影片，`?page=N` 分页；搜索走 `/cn/search/{关键词}`；无需登录。
+- 播放：详情页静态多路提取 HLS（m3u8 直链/字段/base64/packed 还原/surrit playlist），带 Referer/UA；广告与站外下载链接过滤，不模拟点击。
+- 离线校验与冒烟通过，待真机验证（播放源提取、封面 CDN 域名）。
+
 ## 废文网（废文.com / SosadFun） · 1.0.0
 
 - 插件 id：`com.sosadfun.novel`
